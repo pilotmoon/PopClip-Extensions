@@ -5,3 +5,4 @@ keywords: movie film review
 icon: letterboxd-mask.svg
 app: { name: Letterboxd, link: https://letterboxd.com/ }
 url: https://letterboxd.com/search/***/
+popclip version: 4225
