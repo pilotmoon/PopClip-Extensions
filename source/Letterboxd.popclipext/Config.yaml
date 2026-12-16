@@ -1,0 +1,7 @@
+name: Letterboxd
+identifier: com.pilotmoon.popclip.extension.letterboxd
+description: Search films on Letterboxd.
+keywords: movie film review
+icon: letterboxd-mask.svg
+app: { name: Letterboxd, link: https://letterboxd.com/ }
+url: https://letterboxd.com/search/***/
