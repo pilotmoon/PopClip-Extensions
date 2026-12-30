@@ -4,7 +4,8 @@ Runs the selected text as a command in the current terminal window.
 
 One can choose either default Terminal, [iTerm2](https://iterm2.com/),
 [Warp](https://www.warp.dev/), [Ghostty](https://ghostty.org/),
-[kitty](https://sw.kovidgoyal.net/kitty/), or [cmux](https://cmux.com/).
+[kitty](https://sw.kovidgoyal.net/kitty/), [cmux](https://cmux.com/), or
+[Rex](https://rex.superlogical.com/).
 
 ## Features
 
@@ -31,8 +32,10 @@ One can choose either default Terminal, [iTerm2](https://iterm2.com/),
 
 In the extension settings, you can configure:
 
-- Terminal Emulator: Choose between Terminal, iTerm2, Warp, Ghostty, kitty, or
-  cmux.
+- Terminal Emulator: Choose between Terminal, iTerm2, Warp, Ghostty, kitty,
+  cmux, or Rex. Rex support requires the Rex macOS app and uses the `rex` CLI
+  bundled inside `/Applications/Rex.app`; no separate CLI installation is
+  required.
 - Prepend Command: Text to insert before the selected text (optional)
 - Append Command: Text to insert after the selected text (optional)
 - Use New Tab: Opens command in a new tab instead of the current tab
@@ -46,11 +49,12 @@ Oliver using script from
 [parterburn](https://gist.github.com/parterburn/e832b9090ee35eb830529de8bd978b82).
 Prepend/append functionality added by Shayon Pal. Ghosstty support added by
 [Licardo](https://github.com/L1cardo). Kitty support added by 
-[herbhuang](https://github.com/herbhuang).
+[herbhuang](https://github.com/herbhuang). Rex support added by Dave Carlton.
 
 
 ## Changelog
 
+- 30 Dec 2026: Add Rex support.
 - 11 Jul 2026: Add cmux support.
 - 28 Nov 2025: Add kitty support.
 - 20 Oct 2025: Add Ghostty support.

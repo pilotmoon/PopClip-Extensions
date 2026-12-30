@@ -1,8 +1,8 @@
 {
   "name": "Terminal",
   "identifier": "com.pilotmoon.popclip.extension.rtc",
-  "description": "Run the selected text as a command in the active terminal window with optional prepend/append text. Supports Terminal, iTerm2, Warp, Ghostty, kitty, and cmux.",
-  "keywords": "terminal iterm2 warp ghostty kitty cmux run command",
+  "description": "Run the selected text as a command in the active terminal window with optional prepend/append text. Supports Terminal, iTerm2, Warp, Ghostty, kitty, cmux, and Rex.",
+  "keywords": "terminal iterm2 warp ghostty kitty cmux rex run command",
   "popclip version": 4151,
   "icon": "RTC.png",
   "actions": [
@@ -59,6 +59,16 @@
         "bundleIdentifiers": ["com.cmuxterm.app"],
         "checkInstalled": false
       }
+    },
+    {
+      "requirements": ["text", "option-term=Rex"],
+      "applescript file": "rex.applescript",
+      "app": {
+        "name": "Rex",
+        "link": "https://rex.superlogical.com/",
+        "bundleIdentifiers": ["com.superlogical.rex"],
+        "checkInstalled": false
+      }
     }
   ],
   "options": [
@@ -71,9 +81,10 @@
         "Warp",
         "Ghostty",
         "kitty",
-        "cmux"
+        "cmux",
+        "Rex"
       ],
-      "valueLabels": ["Terminal", "iTerm2", "Warp", "Ghostty", "kitty", "cmux"],
+      "valueLabels": ["Terminal", "iTerm2", "Warp", "Ghostty", "kitty", "cmux", "Rex"],
       "identifier": "term"
     },
     {
