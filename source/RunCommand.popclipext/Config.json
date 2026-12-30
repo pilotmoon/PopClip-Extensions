@@ -65,7 +65,7 @@
       "applescript file": "rex.applescript",
       "app": {
         "name": "Rex",
-        "link": "https://rex.superlogical.com/",
+        "link": "https://www.superlogical.com/rex",
         "bundleIdentifiers": ["com.superlogical.rex"],
         "checkInstalled": false
       }
