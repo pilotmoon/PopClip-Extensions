@@ -51,7 +51,7 @@ Prepend/append functionality added by Shayon Pal. Ghosstty support added by
 
 ## Changelog
 
-- 30 Dec 2026: Add Rex support.
+- 30 Dec 2026: Add Rex support. Requires PopClip 2026.8.1 (6221) or later.
 - 11 Jul 2026: Add cmux support.
 - 28 Nov 2025: Add kitty support.
 - 20 Oct 2025: Add Ghostty support.

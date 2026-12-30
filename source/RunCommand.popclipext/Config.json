@@ -3,7 +3,8 @@
   "identifier": "com.pilotmoon.popclip.extension.rtc",
   "description": "Run the selected text as a command in the active terminal window with optional prepend/append text. Supports Terminal, iTerm2, Warp, Ghostty, kitty, cmux, and Rex.",
   "keywords": "terminal iterm2 warp ghostty kitty cmux rex run command",
-  "popclip version": 4151,
+  "popclipVersion": 6221,
+  "entitlements": ["script"],
   "icon": "RTC.png",
   "actions": [
     {
@@ -62,7 +63,7 @@
     },
     {
       "requirements": ["text", "option-term=Rex"],
-      "applescript file": "rex.applescript",
+      "javascriptFile": "rex.js",
       "app": {
         "name": "Rex",
         "link": "https://www.superlogical.com/rex",
