@@ -1,0 +1,8 @@
+name: Google Books
+identifier: com.pilotmoon.popclip.extension.google-books
+description: Search for books, and text inside them, on Google Books.
+keywords: book author title quote isbn
+icon: googlebooks.svg
+app: { name: Google Books, link: https://books.google.com/ }
+url: https://www.google.com/search?udm=36&q=***
+popclip version: 4225
